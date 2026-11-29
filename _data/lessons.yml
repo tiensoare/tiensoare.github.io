@@ -1,0 +1,24 @@
+# Videos shown on /lessons/, grouped by category.
+# `youtube` is the video ID - the part after "v=" in https://www.youtube.com/watch?v=VIDEO_ID
+# (or after "youtu.be/"). `title` is shown in small text under the video.
+# Categories appear in the order listed in `display_categories` on _pages/lessons.md.
+
+- youtube: AN0536kVhos
+  title: Array
+  category: DSA
+  importance: 1
+
+- youtube: 2eLShPIjqeQ # replace with your video ID
+  title: Linked List
+  category: DSA
+  importance: 1
+
+- youtube: NBZZuh5ASuE # replace with your video ID
+  title: Tree
+  category: DSA
+  importance: 1
+
+- youtube: B3enXFprdLA # replace with your video ID
+  title: Graph
+  category: DSA
+  importance: 1
