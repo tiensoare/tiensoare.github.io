@@ -5,20 +5,52 @@
 
 - youtube: AN0536kVhos
   title: Array
-  category: DSA
+  category: data structures
+  importance: 1
+
+- youtube: R3pfek1uyrI
+  title: Stack
+  category: data structures
+  importance: 1
+
+- youtube: nkw0LGobd7g
+  title: Queue
+  category: data structures
+  importance: 1
+
+- youtube: t37CHGq-zZo # replace with your video ID
+  title: Hash Set
+  category: data structures
+  importance: 1
+
+- youtube: PQ5UFBzeu-A # replace with your video ID
+  title: Hash Map
+  category: data structures
   importance: 1
 
 - youtube: 2eLShPIjqeQ # replace with your video ID
   title: Linked List
-  category: DSA
+  category: data structures
   importance: 1
 
 - youtube: NBZZuh5ASuE # replace with your video ID
   title: Tree
-  category: DSA
+  category: data structures
   importance: 1
 
 - youtube: B3enXFprdLA # replace with your video ID
   title: Graph
-  category: DSA
+  category: data structures
   importance: 1
+
+- youtube: fx4jirW7QeM # replace with your video ID
+  title: Breadth First Search
+  category: algorithms
+  importance: 1
+
+- youtube: aPt-_SCmaxI # replace with your video ID
+  title: Depth First Search
+  category: algorithms
+  importance: 1
+
+

@@ -5,7 +5,7 @@ permalink: /lessons/
 description: Click on each video to watch the lessons
 nav: true
 nav_order: 4
-display_categories: [DSA]
+display_categories: [data structures, algorithms]
 ---
 
 <!-- pages/lessons.md - videos are listed in _data/lessons.yml. Keep this file ASCII-only. -->
@@ -49,7 +49,7 @@ display_categories: [DSA]
   <a id="{{ category }}" href=".#{{ category }}">
     <h2 class="category">{{ category }}</h2>
   </a>
-  {% assign categorized_lessons = site.data.lessons | where: "category", category | sort: "importance" %}
+  {% assign categorized_lessons = site.data.lessons | where: "category", category %}
   <div class="row row-cols-1 row-cols-md-3">
     {% for lesson in categorized_lessons %}
     <div class="col">

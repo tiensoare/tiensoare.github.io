@@ -48,10 +48,6 @@ I have been a Teaching Assistant (TA) for some Computer Science undergraduate in
 - Supported students in learning object-oriented programming through labs, office hours, and one-on-one debugging sessions.
 - **Description:** Fundamental concepts of programming from an object-oriented perspective. Basic software engineering principles and programming skills in a programming language that supports the object-oriented paradigm. Simple data types, control structures, array and string data structures, basic algorithms, testing and debugging. A basic model of the computer as an abstract machine. Modeling and problem-solving skills applicable to programming at this level.
 
-### Resources
-
-[a placeholder for my videos on CS concepts for the final project]
-
 {% comment %}
 
 This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.

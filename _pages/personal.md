@@ -4,7 +4,7 @@ title: personal
 permalink: /personal/
 description: A sneak peek into my world outside of research
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
 Outside of research, I am a pencil artist, a proud former cat parent, and a firm believer that there is no single "right" path into computing. Here's a little more about the journey that brought me here and the things that keep me inspired along the way.
