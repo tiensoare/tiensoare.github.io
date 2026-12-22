@@ -21,24 +21,25 @@
 # Website: from website
 
 ######################################################
-# 2026
+# 2027
 ######################################################
 
-@misc{nguyen2026assessinglargelanguagemodels,
-  abbr = {arXiv},
+@INPROCEEDINGS{nguyen2027canllmsstabilizenumericalexpressions,
+  abbr = {ICSE 2027},
   selected = {true},
-  preview = {arxiv.png},
+  preview = {icse2027logo.jpeg},
   bibtex_show = {true},
 
-  title={Assessing Large Language Models for Stabilizing Numerical Expressions in Scientific Software}, 
+  title={Can LLMs Stabilize Numerical Expressions in Scientific Software?}, 
   author={Nguyen, Tien and Sundararajah, Kirshanthan and Gulzar, Muhammad Ali},
-  year={2026},
+  booktitle={2027 IEEE/ACM 49th International Conference on Software Engineering (ICSE)}, 
+  year={2027},
   eprint={2604.04854},
   archivePrefix={arXiv},
   primaryClass={cs.SE},
   pdf={https://arxiv.org/abs/2604.04854},
   url={https://arxiv.org/abs/2604.04854},
-  code={https://anonymous.4open.science/r/LLMNumberICSE26/README.md},
+  code={https://anonymous.4open.science/r/LLMNumberICSE2027/README.md},
   abstract={Scientific software relies on high-precision computation, yet finite floating-point representations introduce precision errors that propagate in safety-critical domains. Despite growing use of large language models (LLMs) in scientific applications, their reliability in handling floating-point numerical stability has not been systematically evaluated. This paper evaluates LLMs' reasoning through two tasks: (1) detecting instability in numerical expressions by generating error-inducing inputs (detection), and (2) rewriting expressions to improve numerical stability (stabilization). Building on popular numerical benchmarks, we assess 4 state-of-the-art LLMs on 2,037numerical structures, including nested conditionals, high-precision literals, and multi-variable arithmetic, across 469,000 tasks. Our results show that LLMs complement traditional approaches in detecting and stabilizing numerically unstable computations. Notably, LLMs outperform baseline methods precisely where the latter fail, stabilizing 61.2% of expressions the baseline fails to improve. More broadly, however, traditional baselines outperform LLMs: Herbie stabilizes 93.7% of the expressions compared to 67.2% by LLMs, and on expressions that both stabilize, Herbie achieves higher accuracy in 42.7% of cases. LLMs struggle with control flow and high-precision literals, consistently removing such structures rather than reasoning about their numerical implications, while performing substantially better on purely symbolic expressions. Even when LLMs preserve structure, their numerical reasoning falters, yielding semantically inequivalent expressions in over 46% of cases. These findings suggest LLMs are effective at stabilizing expressions that classical techniques cannot, yet struggle when high-precision magnitudes and control-flow semantics demand precise reasoning, since such concrete patterns are rarely seen during training.}
 }
 

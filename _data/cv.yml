@@ -28,7 +28,7 @@ cv:
         url: https://www.vt.edu/
         area: Computer Science
         studyType: Doctor of Philosophy
-        start_date: 2023
+        start_date: 2023-08
         end_date:
         score: "4.0"
         # courses: "Theory of Relativity"
@@ -73,7 +73,7 @@ cv:
       - company: Department of Computer Science, Virginia Tech
         position: Graduate Research Assistant
         location: Blacksburg, VA, USA
-        start_date: 2023
+        start_date: 2023-08
         end_date:
         # summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
         highlights:
@@ -149,12 +149,12 @@ cv:
       #   summary: Awarded for outstanding scientific achievement
 
     Publications:
-      - title: Assessing Large Language Models for Stabilizing Numerical Expressions in Scientific Software
+      - title: Can LLMs Stablize Numerical Expressions in Scientific Software?
         authors:
           - Tien Nguyen
           - Kirshanthan Sundararajah
           - Muhammad Ali Gulzar
-        publisher: arXiv (in submission to ICSE 2027)
+        publisher: IEEE/ACM ICSE 2027
         releaseDate: 2026-04-08
         url: https://arxiv.org/abs/2604.04854
         summary: First evaluation of LLM reasoning for high-precision numerical computation, showing that LLMs fix many expressions that classical tools cannot, making them a complementary tool for numerical robustness.
